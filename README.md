@@ -53,24 +53,23 @@ Remove outdated or irrelevant research with confirmation.
 Note: “Projects” in the codebase represent curated research items, reports, or surveillance outputs.
 
 ## Component Architecture
-- Components
-App.jsx	Root component: manages all global state
-Header.jsx:	Site title and introduction
-SearchInput.jsx:	Search functionality
-CategoryFilter.jsx:	Category selection
-ProjectGrid.jsx:	Grid layout or empty state
-ProjectCard.jsx:	Individual research card
-AddProjectModal.jsx:	Add research entry form
-EditProjectModal.jsx:	Edit research entry form
-ConfirmDialog.jsx:	Delete confirmation
+- App.jsx	Root component: manages all global state
+- Header.jsx:	Site title and introduction
+- SearchInput.jsx:	Search functionality
+- CategoryFilter.jsx:	Category selection
+- ProjectGrid.jsx:	Grid layout or empty state
+- ProjectCard.jsx:	Individual research card
+- AddProjectModal.jsx:	Add research entry form
+- EditProjectModal.jsx:	Edit research entry form
+- ConfirmDialog.jsx:	Delete confirmation
 
 ## Data Flow & Design Philosophy
 
-• All state is managed in App.jsx
-• Data flows downward through props
-• User actions propagate upward via callbacks
-• Minimal prop drilling
-• Designed to be backend-ready
+- All state is managed in App.jsx
+- Data flows downward through props
+- User actions propagate upward via callbacks
+- Minimal prop drilling
+- Designed to be backend-ready
 
 ## Categories Included
 
@@ -84,29 +83,28 @@ Categories can be customized in src/data/initialProjects.js.
 
 ## Known Limitations
 
-• No persistent storage — data resets on refresh
-• No backend or database (yet)
-• Uploaded images are temporary (base64)
-• No external API integration in the current version
+- No persistent storage — data resets on refresh
+- No backend or database (yet)
+- Uploaded images are temporary (base64)
+- No external API integration in the current version
 
 These limitations are intentional for a front-end–focused implementation.
 
 ## Technologies Used
 
-• React 18 (Hooks: useState, useEffect, useRef)
-• Vite (development and build tooling)
-• Plain CSS (no UI frameworks)
-• FileReader API for image handling
+- React 18 (Hooks: useState, useEffect, useRef)
+- Vite (development and build tooling)
+- Plain CSS (no UI frameworks)
+- FileReader API for image handling
 
 No external dependencies beyond React and Vite.
 
 ## Future Enhancements
 
-• Backend integration (database + API)
-• Persistent storage (localStorage or server-side)
-• Tag-based signal classification
-• Bioinformatics and molecular signal categories
-• Data visualization and trend summaries
+- Backend integration (database + API)
+- Persistent storage (localStorage or server-side)
+- Tag-based signal classification
+- Data visualization and trend summaries
 
 ## Disclaimer
 
