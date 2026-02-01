@@ -1,63 +1,114 @@
-## Health & Research Portfolio Platform
-A professional React portfolio application for showcasing work in food safety, public health, environmental health, and research. Built with proper component architecture and full CRUD operations.
+## pH Signals — Public Health Research Index
 
-## What This Is
-A digital platform for health professionals and researchers to go through recently curated critical public health issues. Designed for:
+A modern React application for curating and organizing critical public health research across food safety, disease surveillance, environmental health, nutrition, and related biological indicators.
 
-Food safety specialists
-Public health workers
-Environmental health officers
-Health researchers
-Epidemiologists
+This platform is designed to help users discover credible, high-impact research signals without having to sift through dozens of journals, databases, or organizational websites.
 
+Compiled and maintained by Lydia K. Buchichi
 
-## Features
- Browse Projects — View all work in a responsive card grid
- Search — Real-time filtering by title, tags, organization, or description
- Filter by Category — Food Safety, Public Health, Research, Environmental Health
- Fully Responsive — Works on desktop, tablet, and mobile
-- Admin Features:
- Add Projects — Modal form with image support (URL or file upload)
- Edit Projects — Click the edit icon on any card to modify existing work
- Delete Projects — Click the delete icon with confirmation dialog
+## What This Platform Is
 
+pH Signals is an independently curated public health research index.
 
+It does not publish original research. Instead, it organizes and highlights peer-reviewed studies, institutional reports, and surveillance outputs produced by universities, public health agencies, and research organizations.
 
-## Sample Projects Included
-The app comes with sample projects across public and environmental health
+Each entry represents a research signal — evidence that informs population health understanding, policy, or systems decision-making.
+
+## Who This Is For
+
+This platform is intended for:
+
+• Public health professionals
+• Food safety and quality specialists
+• Environmental health officers
+• Epidemiologists and surveillance analysts
+• Health researchers and students
+• Policy and systems-level decision makers
+
+## Core Features
+
+- Curated Research Index:
+Browse a collection of selected public health research items displayed in a responsive card layout.
+
+- Search & Filtering:
+Dynamically filter research by title, keywords, organization, or category.
+
+- Category-Based Organization:
+Research is organized across domains such as Food Safety, Public Health, Environmental Health, Nutrition, and Research & Surveillance.
+
+- Responsive Design:
+Optimized for desktop, tablet, and mobile viewing.
+
+## Admin & Curation Features
+
+- Add Research Entries:
+Add new research items through a controlled form interface.
+
+- Edit Existing Entries:
+Update titles, descriptions, links, or metadata.
+
+- Delete Entries:
+Remove outdated or irrelevant research with confirmation.
+
+Note: “Projects” in the codebase represent curated research items, reports, or surveillance outputs.
 
 ## Component Architecture
-ComponentPurposeApp.jsxRoot component — manages all stateHeader.jsxHero bannerSearchInput.jsxSearch text inputCategoryFilter.jsxCategory filter pillsProjectGrid.jsxGrid of cards or empty stateProjectCard.jsxSingle project card with edit/delete buttonsAddProjectModal.jsxForm for adding new projectsEditProjectModal.jsxForm for editing existing projectsConfirmDialog.jsxDelete confirmation dialog
-## Data Flow:
+- Components
+App.jsx	Root component: manages all global state
+Header.jsx:	Site title and introduction
+SearchInput.jsx:	Search functionality
+CategoryFilter.jsx:	Category selection
+ProjectGrid.jsx:	Grid layout or empty state
+ProjectCard.jsx:	Individual research card
+AddProjectModal.jsx:	Add research entry form
+EditProjectModal.jsx:	Edit research entry form
+ConfirmDialog.jsx:	Delete confirmation
 
-All state lives in App.jsx
-Data flows down via props
-Events flow up via callbacks
-No prop drilling
+## Data Flow & Design Philosophy
 
+• All state is managed in App.jsx
+• Data flows downward through props
+• User actions propagate upward via callbacks
+• Minimal prop drilling
+• Designed to be backend-ready
 
-## Categories Available
+## Categories Included
 
-Food Safety — Outbreak investigations, HACCP, food handling
-Public Health — Community health, disease surveillance, health systems
-Research — Clinical trials, epidemiology, policy research
-Environmental Health — Water quality, sanitation, WASH programs
-Other — Any work that doesn't fit above
+• Food Safety — outbreaks, contamination, HACCP, regulation
+• Public Health — population health, systems, policy
+• Environmental Health — water, sanitation, exposure pathways
+• Research & Surveillance — epidemiology, monitoring, indicators
+• Other — cross-cutting or interdisciplinary work
 
-You can customize categories in src/data/initialProjects.js and both modal components.
+Categories can be customized in src/data/initialProjects.js.
 
 ## Known Limitations
 
-No persistence — Data lives in React state only. Refreshing resets to sample projects. Add localStorage or a backend to persist data.
-File uploads are temporary — Uploaded images convert to base64 and work until refresh. Real apps would upload to a server/cloud storage.
-No image validation — Accepts any URL without checking if it's actually an image.
+• No persistent storage — data resets on refresh
+• No backend or database (yet)
+• Uploaded images are temporary (base64)
+• No external API integration in the current version
 
+These limitations are intentional for a front-end–focused implementation.
 
-## Technologies
+## Technologies Used
 
-- React 18 — Hooks (useState, useEffect, useRef)
-- Vite — Fast dev server
-- Plain CSS — No frameworks, just custom properties
-- FileReader API — For local image uploads
+• React 18 (Hooks: useState, useEffect, useRef)
+• Vite (development and build tooling)
+• Plain CSS (no UI frameworks)
+• FileReader API for image handling
 
 No external dependencies beyond React and Vite.
+
+## Future Enhancements
+
+• Backend integration (database + API)
+• Persistent storage (localStorage or server-side)
+• Tag-based signal classification
+• Bioinformatics and molecular signal categories
+• Data visualization and trend summaries
+
+## Disclaimer
+
+All research content belongs to the original authors and publishing organizations.
+This platform serves as a navigation and discovery layer, not a replacement for original sources.
